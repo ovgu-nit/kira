@@ -17,6 +17,7 @@ This website is built with:
    ```
 3. Install dependencies:
    ```bash
+   bundle config set --local path 'vendor/bundle'
    bundle install
    ```
 4. Start local server:
