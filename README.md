@@ -16,12 +16,19 @@ This website is built with:
    cd kira
    ```
 3. Install dependencies:
+   > In case you place your repository on a external/secondary drive under Linux you may have to point your bundle install to a different linux native drive, because when the external/secondary drive is mounted on a filesystem or mount option (such as NTFS, exFAT, FAT32, or a restrictive Linux mount) it blocks `chmod` / permission changes (Operation not permitted) during `install -c -m 0755` and the whole install will not work. Look at [Fix your Bundle Install Location](#fix-your-bundle-install-location)
+   
    ```bash
-   bundle config set --local path 'vendor/bundle'
    bundle install
    ```
-4. Start local server:
+5. Start local server:
    ```bash
    bundle exec jekyll serve
    ```
-5. View website at: http://localhost:4000
+6. View website at: http://localhost:4000
+
+### Fix your Bundle Install Location
+Run this to fix the install path before `bundle install`:
+```bash
+bundle config set --local path '~/jekyll-bundle/kira'
+```
