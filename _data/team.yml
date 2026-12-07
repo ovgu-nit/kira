@@ -1,11 +1,11 @@
 # Project team members listed below will appear on the /team page
 
-- name: Department of Radiology and Nuclear Medicine, University Medicine Magdeburg
-  role: Clinical Partner (Project Lead)
-  image: https://www.cd.ovgu.de/cd_media/CD_OVGU/Fakult%C3%A4tsmerkmale/Logo_Abbildungen/FME/Signet_FME_1-height-145-width-344.svg
-  description: The Department of Radiology and Nuclear Medicine (KRN) at University Medicine Magdeburg is internationally recognized for its focus on interventional radiology. The department performs a wide range of image-guided interventional procedures as part of its daily clinical routine. Its research focuses on the methodological development of vascular and interstitial interventions, imaging systems, and medical devices. The department is a co-applicant of the STIMULATE research campus and operates the ERDF-funded "Interventional CT with Robotics" research suite, which serves as the real-world laboratory for KIRA.
-
 - name: Neuro-Information Technology Group, Otto-von-Guericke-Universität Magdeburg
   role: Research Group
   image: https://www.cd.ovgu.de/cd_media/CD_OVGU/Fakult%C3%A4tsmerkmale/Logo_Abbildungen/FEIT/Signet_FEIT_1-height-145-width-344.svg
   description: The Neuro-Information Technology (NIT) group at Otto-von-Guericke University Magdeburg operates at the intersection of multisensory information acquisition and processing, human-machine interaction, and information perception. The group has built its long-standing expertise in AI-based human-robot collaboration, environment modeling, situation analysis, SLAM, and 3D object and behavior analysis through projects for medical and industrial applications.
+
+- name: Department of Radiology and Nuclear Medicine, University Medicine Magdeburg
+  role: Clinical Partner
+  image: https://www.cd.ovgu.de/cd_media/CD_OVGU/Fakult%C3%A4tsmerkmale/Logo_Abbildungen/FME/Signet_FME_1-height-145-width-344.svg
+  description: The Department of Radiology and Nuclear Medicine (KRN) at University Medicine Magdeburg is internationally recognized for its focus on interventional radiology. The department performs a wide range of image-guided interventional procedures as part of its daily clinical routine. Its research focuses on the methodological development of vascular and interstitial interventions, imaging systems, and medical devices. The department is a co-applicant of the STIMULATE research campus and operates the ERDF-funded "Interventional CT with Robotics" research suite, which serves as the real-world laboratory for KIRA.
