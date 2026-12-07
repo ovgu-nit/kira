@@ -28,7 +28,7 @@ This website is built with:
 6. View website at: http://localhost:4000
 
 ### Fix your Bundle Install Location
-Run this to fix the install path before `bundle install`:
+Run this to fix the install path before `bundle install` (Make sure to point it at a location in a supported file system format that is mounted non restrictively - usually `~` will fulfil this):
 ```bash
 bundle config set --local path '~/jekyll-bundle/kira'
 ```
