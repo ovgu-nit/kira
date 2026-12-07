@@ -1,0 +1,52 @@
+// Footer
+
+body > footer {
+  background-color: $footer;
+  border-top: 5px solid lighten($footer, 50);
+  color: lighten($footer, 50);
+  font-size: 0.9rem;
+  padding: $grid-gutter-width / 2 0;
+
+  .container {
+    margin-top: 1rem;
+  }
+
+  a,
+  a:hover,
+  a:visited {
+    color: $white;
+  }
+
+  // Font Awesome icons
+  .fa-inverse {
+    color: $footer;
+  }
+  .fa-ul {
+    margin-left: 1.5rem;
+  }
+
+  // Funding line with logo
+  .funding-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .funding-logo {
+    height: 48px;
+    width: auto;
+    vertical-align: middle;
+  }
+
+  // License notice
+  .small.mt-2 {
+    p {
+      display: inline;
+
+      & + p:before {
+        content: " — ";
+      }
+    }
+  } 
+}

@@ -1,0 +1,20 @@
+# Footer content is organized in columns, with the first one reserved for social icons (defined in _config.yml).
+# You can also add a small print license statement at the bottom.
+
+# Columns (the more you add, the narrower they will be)
+columns:
+  - description: >
+      <div style="display:flex; align-items:center; gap:1rem;">
+        <img src="/kira/assets/theme/images/eu-emblem.png"
+             alt="Emblem of the European Union"
+             style="height:60px; width:auto;">
+        <span>
+          <strong>Co-funded by the European Union.</strong>
+          KIRA is funded by the European Union through the European Regional Development Fund (ERDF) as part of the Sachsen-Anhalt WISSENSCHAFT STEP program under grant number ZS/2025/09/206793.
+        </span>
+      </div>
+    links:
+
+license: >
+  Content on this site is licensed under a [CC BY 4.0 License](http://creativecommons.org/licenses/by/4.0/).
+  \| Theme: [Petridish](https://github.com/peterdesmet/petridish)
